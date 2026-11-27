@@ -49,7 +49,7 @@ We provide some examples to process input of a monocular, monocular-inertial, st
 
 Clone the repository:
 ```
-git clone https://github.com/thanhnguyencanh/IRAF-SLAM
+git clone https://github.com/pairs-lab/IRAF-SLAM
 ```
 
 We provide a script `build.sh` to build the *Thirdparty* libraries and *ORB-SLAM3*. Please make sure you have installed all required dependencies (see section 2). Execute:
